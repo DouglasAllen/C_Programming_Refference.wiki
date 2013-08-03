@@ -21,3 +21,6 @@ C Source Programs
 19. [*lab4a.c*](https://github.com/DouglasAllen/C_Programming_Refference/blob/master/src/lab4a.c)
 20. [**]()
 21. [**]()
+22. [**]()
+23. [**]()
+24. [**]()
